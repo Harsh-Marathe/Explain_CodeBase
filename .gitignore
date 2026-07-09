@@ -1,0 +1,25 @@
+# Python virtual environment and execution caches
+backend/venv/
+backend/temp_repos/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Node dependencies and build production artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Local environment variables and secrets (contains sensitive API keys)
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
