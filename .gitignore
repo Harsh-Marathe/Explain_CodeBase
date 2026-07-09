@@ -23,3 +23,6 @@ frontend/.env.production.local
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local-only interview prep file — not needed on GitHub
+PROJECT_EXPLANATION.txt
